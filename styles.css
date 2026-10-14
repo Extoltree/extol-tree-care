@@ -111,6 +111,18 @@ small {
   color: var(--muted);
 }
 
+.credentials {
+  color: var(--green);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  span {
+    white-space: nowrap;
+  }
+}
+
 /* Layout
    ========================================== */
 
