@@ -265,8 +265,39 @@ header .content {
 
 #shop .content {
   margin-inline: auto;
-  max-width: 650px;
+  max-width: 1000px;
   text-align: center;
+}
+
+#shop .merch-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin-block: 2rem;
+
+  @media screen and (min-width: 768px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  a {
+    color: var(--green);
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    gap: 0.5rem;
+    text-decoration: none;
+
+    &:hover img {
+      transform: scale(1.03);
+    }
+  }
+
+  img {
+    border-radius: 0.5rem;
+    height: auto;
+    transition: transform 0.3s;
+    width: 100%;
+  }
 }
 
 #testimonials,
