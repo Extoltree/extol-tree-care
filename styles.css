@@ -263,6 +263,12 @@ header .content {
   }
 }
 
+#shop .content {
+  margin-inline: auto;
+  max-width: 650px;
+  text-align: center;
+}
+
 #testimonials,
 #gallery {
   .content {
